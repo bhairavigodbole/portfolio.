@@ -1,0 +1,8 @@
+{
+  "name": "design-museum",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node start.js",
+    "local": "node local.js"
+  }
+}

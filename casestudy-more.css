@@ -1,0 +1,45 @@
+/* Aayu and Svayaa only. Everything is scoped to .cm */
+.cm .cs-mock.cm-mock{background:none;box-shadow:none;border-radius:0;overflow:visible}
+.cm .cs-mock.cm-mock img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:contain}
+.cm-aayu .cs-mock.cm-mock{width:min(88vw,98vh);aspect-ratio:963/902}
+.cm-aayu .cs-mock.cm-mock img{-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent),linear-gradient(#000 84%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#000 80%,transparent),linear-gradient(#000 84%,transparent);mask-composite:intersect}
+.cm-svayaa .cs-mock.cm-mock{width:min(1100px,92vw,130vh);aspect-ratio:1300/820}
+.cm-svayaa .cs-key strong{color:#fff}
+.cm .cs-meta>div{max-width:340px;line-height:1.5}
+.cm .cs-ch>p b{font-weight:500;color:var(--accent)}
+.cm em{font-style:normal;color:var(--accent)}
+.cm-svayaa em{color:#ff7383}
+.cm-text p{font-weight:300;font-size:19px;line-height:1.6;max-width:680px;margin-top:18px}
+.cm .cm-text h4{margin-top:0}
+.cm .cm-text p.cm-quote{font-weight:500;font-size:28px;line-height:1.4;color:var(--accent)}
+.cm .cm-statement{font-weight:300;font-size:25px;line-height:1.55;max-width:760px;padding:28px 32px;border-radius:22px;background:var(--card);margin-top:32px}
+.cm-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:center;margin-top:20px}
+.cm-split.cm-rev{grid-template-columns:minmax(0,.5fr) minmax(0,1fr)}
+.cm-cut{display:block;width:100%;max-width:320px;justify-self:center}
+.cm-art{display:block;width:100%;border-radius:22px;background:#fff}.cm-sit{max-width:300px;padding:16px}
+.cm-pic{display:block;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 20px 44px rgba(0,0,0,.22)}
+.cm-pic img{display:block;width:100%;height:auto}
+.cm-two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px;align-items:start}
+.cm-boxes{display:flex;flex-wrap:wrap;gap:16px;list-style:none;padding:0;margin-top:20px}
+.cm-boxes li{flex:1 1 240px;padding:22px;border-radius:18px;border:1px solid var(--line);background:var(--card);font-weight:300;font-size:17px;line-height:1.5}
+.cm-boxes.cm-big li{flex-basis:320px;font-size:21px;padding:28px}
+.cm-boxes.cm-three li{flex-basis:200px;text-align:center;font-weight:500;color:var(--accent)}
+.cm-persona{margin-top:44px;padding:28px;border-radius:24px;border:1px solid var(--line)}
+.cm-who{display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px;align-items:start}
+.cm-face img{display:block;width:100%;aspect-ratio:5/6;object-fit:cover;object-position:top;border-radius:18px 18px 0 0;background:#fff}
+.cm-face blockquote{margin:0;padding:14px 16px;border-radius:0 0 18px 18px;background:linear-gradient(90deg,#2b2fc9,#1479c9);color:#fff;font-size:14px;line-height:1.45}
+.cm-persona h5{font-weight:400;font-size:30px;margin-bottom:12px}.cm-persona .cs-chips span{font-size:13px;padding:6px 14px}
+.cm-persona dl{margin-top:18px}.cm-persona dl div{padding:6px 0;font-size:15px;line-height:1.4}.cm-persona dt{display:inline;font-weight:600}.cm-persona dd{display:inline;margin:0;font-weight:300}
+.cm-box{padding:20px;border-radius:18px;background:var(--card);margin-top:16px}
+.cm-box h6{font-weight:500;font-size:16px;color:var(--accent);margin-bottom:8px}.cm-box p{font-weight:300;font-size:16px;line-height:1.55}
+.cm-quad{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.cm-box .cs-list li{font-size:15px;padding:9px 0 9px 18px}.cm-box .cs-list li::before{top:17px;width:6px;height:6px}
+.cm-screens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px;align-items:start;margin-top:20px}
+.cm-screens figure{margin:0 auto;width:100%;max-width:260px}.cm-screens .cm-pic{border-radius:22px;transition:transform .45s cubic-bezier(.2,.8,.2,1)}.cm-screens .cm-pic:hover{transform:translateY(-8px)}
+.cm-screens figcaption{margin-top:12px;font-size:14px;text-align:center;opacity:.8}
+.cm-hint{margin-top:14px;font-size:13px;opacity:.65}
+.cm .cm-thanks{margin-top:80px;text-align:center;font-weight:300;font-size:38px;color:var(--accent)}
+@media(max-width:860px){
+ .cm-split,.cm-split.cm-rev,.cm-two,.cm-who,.cm-quad{grid-template-columns:1fr}
+ .cm-face{max-width:260px}.cm-persona{padding:16px}.cm-screens{grid-template-columns:1fr 1fr;gap:28px 14px}
+ .cm-wide{overflow-x:auto}.cm-wide img{width:auto;min-width:100%;max-width:none;height:min(70vh,520px)}
+ .cm-aayu .cs-mock.cm-mock,.cm-svayaa .cs-mock.cm-mock{width:96vw}}
